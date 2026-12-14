@@ -1,0 +1,10 @@
+﻿*.exe
+*.pdb
+*.obj
+*.bin
+*.gz
+*.tar
+train-images-idx3-ubyte
+cifar-10-batches-bin/
+.zig-cache/
+zig-out/
